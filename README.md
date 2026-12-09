@@ -2,7 +2,6 @@
 
 A team data analysis and visualization project using New York City yellow taxi trips from January to March 2025. We cleaned the data, explored it with charts, and checked what happened after the congestion fee started on January 5, 2025.
 
-**Team project (6 students):** Eman Al Masri, Lana Mohtaseb, Hamza Abuloha, Hamza AlShaarawi, Noor Shahed, Sameer Abboud
 
 ## What the Project Does
 
