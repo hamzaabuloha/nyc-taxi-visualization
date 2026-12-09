@@ -24,7 +24,7 @@ A simple data visualization project using New York City yellow taxi trips from J
 
 ## Files
 
-- `notebook.ipynb`: the code and charts
+- `Nyc_YellowCaps.ipynb`: the code and charts
 - `presentation.pdf`: the slides
 - `data/`: the taxi data, and the cleaned version
 
